@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ça passe ou ça casse, le jeu de course</title>
+<meta name="description" content="Télécharge la démo gratuite pour Windows : un prototype, un circuit, un chrono à battre.">
+<meta name="theme-color" content="#090911">
+<meta property="og:title" content="Ça passe ou ça casse">
+<meta property="og:description" content="La démo est là. Un prototype, un circuit, un chrono à battre.">
+<meta property="og:image" content="https://fabienlmx.github.io/ok-j-ai-un-plan-arcade/img/crepuscule.jpg">
+<link rel="icon" href="favicon.ico">
+<style>
+/* Couleurs de l'appli OK les mecs et du launcher */
+:root{color-scheme:dark;--fond:#090911;--carte:#131416;--ligne:#2c2d30;--txt:#fafafa;--doux:#b5b7bc;--violet:#ae88ff;--clair:#c7adff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fond);color:var(--txt);font:17px/1.55 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+.l{width:min(1120px,100% - 40px);margin-inline:auto}
+a{color:var(--clair)}
+:focus-visible{outline:3px solid var(--txt);outline-offset:3px;border-radius:6px}
+.hero{min-height:min(860px,100svh);display:grid;align-items:center;padding:64px 0;background:linear-gradient(0deg,var(--fond),transparent 32%),linear-gradient(90deg,rgba(9,9,17,.95),rgba(9,9,17,.72) 42%,rgba(9,9,17,.05) 78%),url(img/crepuscule.jpg) 0 62%/max(135vw,178svh) auto}
+h1{font-size:clamp(46px,8.4vw,104px);line-height:1;letter-spacing:-.03em;margin:0;font-weight:700}
+h1 span{display:block;color:var(--violet)}
+.hero p{max-width:27em;font-size:clamp(17px,1.6vw,20px);margin:24px 0 32px}
+.dl{display:inline-block;background:var(--violet);color:#090911;font-weight:650;font-size:20px;padding:17px 32px;border-radius:8px;text-decoration:none;transition:background .15s}
+.dl:hover{background:var(--clair)}
+.petit{color:var(--doux);font-size:15px;margin:16px 0 0!important}
+section{padding:72px 0 0}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 28px}
+ol{list-style:none;counter-reset:n;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+ol li{counter-increment:n;border-top:2px solid var(--violet);padding-top:18px}
+ol b{display:block;font-size:20px;margin-bottom:6px}
+ol b::before{content:counter(n) ". "}
+ol p,.cfg p{margin:0;color:var(--doux)}
+.vues{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.vues img{display:block;width:100%;height:100%;object-fit:cover;border-radius:8px}
+.vues img:first-child{grid-row:span 2}
+.cfg{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cfg ul{margin:0;padding-left:20px;color:var(--doux)}.cfg li{margin-bottom:8px}
+footer{margin-top:80px;border-top:1px solid var(--ligne);padding:26px 0 40px;color:var(--doux);font-size:15px}
+@media(max-width:760px){ol,.cfg{grid-template-columns:1fr;gap:30px}.vues{grid-template-columns:1fr}.hero{align-items:end;background:linear-gradient(0deg,var(--fond) 34%,rgba(9,9,17,.25) 85%),url(img/crepuscule.jpg) 50% 0/auto 62% no-repeat}.dl{display:block;text-align:center}section{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dl{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="l">
+  <h1>Ça passe <span>ou ça casse</span></h1>
+  <p>Un prototype violet, un circuit, un chrono à battre. La démo est jouable, à toi de voir si ça passe.</p>
+  <a class="dl" href="https://github.com/FabienLMX/ok-j-ai-un-plan-arcade/releases/latest/download/CaPasseOuCaCasse.exe">Télécharger le launcher</a>
+  <p class="petit"><span id="v">Gratuit</span>, pour Windows 10 et 11. Le jeu prend 1,4 Go.</p>
+</div></header>
+<main class="l">
+  <section aria-labelledby="i"><h2 id="i">Installé en un clic</h2>
+    <ol>
+      <li><b>Ouvre le launcher</b><p>Windows peut afficher «&nbsp;éditeur inconnu&nbsp;», car le launcher n'est pas signé. Clique sur «&nbsp;Informations complémentaires&nbsp;», puis «&nbsp;Exécuter quand même&nbsp;».</p></li>
+      <li><b>Clique sur «&nbsp;Installer&nbsp;»</b><p>Tu peux mettre en pause ou fermer, le téléchargement reprendra ensuite.</p></li>
+      <li><b>Clique sur «&nbsp;Jouer&nbsp;»</b><p>Les prochaines versions arrivent dans le launcher, sans tout retélécharger.</p></li>
+    </ol></section>
+  <section aria-labelledby="p"><h2 id="p">En piste</h2>
+    <div class="vues"><img src="img/voiture.jpg" alt="Le prototype violet vu de côté au crépuscule" width="1600" height="900" loading="lazy"><img src="img/ligne-droite.jpg" alt="La voiture dans une ligne droite bordée d'arbres" width="960" height="540" loading="lazy"><img src="img/virage.jpg" alt="Freinage avant un virage, au panneau 200" width="960" height="540" loading="lazy"></div></section>
+  <section class="cfg">
+    <div><h2>Ce qu'il te faut</h2><ul><li>Windows 10 ou 11, en 64 bits</li><li>Une carte graphique compatible DirectX 12</li><li>3 Go libres pendant l'installation</li><li>Un clavier ou une manette</li></ul></div>
+    <div id="notes"><h2>Dans cette démo</h2><ul><li>Une voiture, un circuit, du matin au crépuscule</li><li>Une qualité graphique choisie selon ton PC</li><li>Ton record et tes réglages gardés après chaque mise à jour</li></ul></div>
+  </section>
+</main>
+<footer><div class="l">Démo en cours de développement, faite entre potes. Décors : <a href="https://polyhaven.com">Poly Haven</a>, licence CC0.</div></footer>
+<script>
+// Numéro de la dernière version, lu sur GitHub. Sans réponse, la page reste telle quelle.
+fetch('https://api.github.com/repos/FabienLMX/ok-j-ai-un-plan-arcade/releases/latest').then(r=>r.ok?r.json():0).then(r=>{if(r&&r.tag_name)document.getElementById('v').textContent='Version '+r.tag_name.replace(/^v/,'')+' gratuite'}).catch(()=>{});
+</script>
+</body>
+</html>
